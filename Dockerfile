@@ -8,7 +8,7 @@ FROM docker.io/library/alpine:${IMAGE_ALPINE_VERSION}@sha256:${IMAGE_ALPINE_DIGE
 
 RUN <<EOF
 set -e
-apk add --no-cache ca-certificates=20260909-r0
+apk add --no-cache ca-certificates=20261020-r0
 apk add --no-cache wget=1.25.0-r3
 EOF
 
@@ -47,7 +47,7 @@ LABEL org.opencontainers.image.title="sing-box" \
 
 RUN <<EOF
 set -e
-apk add --no-cache ca-certificates=20260909-r0
+apk add --no-cache ca-certificates=20261020-r0
 EOF
 
 RUN rm -rf /var/lib/apk/tmp/* /var/cache/apk/* /var/log/apk.log
