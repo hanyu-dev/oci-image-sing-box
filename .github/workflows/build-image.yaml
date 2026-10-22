@@ -14,7 +14,7 @@ env:
   IMAGE_BUILD_TARGET_GOARCHS: amd64,arm64
   # See https://github.com/SagerNet/sing-box/releases
   IMAGE_SING_BOX_VERSION: 1.14.1
-  IMAGE_BUILD_REVISION: 0
+  IMAGE_BUILD_REVISION: 1
   # See https://quay.io/repository/buildah/stable?tab=tags
   IMAGE_BUILDAH_VERSION: 1.43.5-immutable
   IMAGE_BUILDAH_DIGEST: 7c2b605262748ace2c5c57c5550942d0adad57aec82ede3070927722306c0ffb
